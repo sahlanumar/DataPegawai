@@ -1,0 +1,362 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DC087A39-279F-422C-A00F-229D2C84E446}|Perusahaan.Web\\Perusahaan.Web.csproj|c:\\users\\irfan\\source\\repos\\perusahaansolution\\perusahaan.web\\pages\\upload.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC087A39-279F-422C-A00F-229D2C84E446}|Perusahaan.Web\\Perusahaan.Web.csproj|solutionrelative:perusahaan.web\\pages\\upload.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC087A39-279F-422C-A00F-229D2C84E446}|Perusahaan.Web\\Perusahaan.Web.csproj|c:\\users\\irfan\\source\\repos\\perusahaansolution\\perusahaan.web\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC087A39-279F-422C-A00F-229D2C84E446}|Perusahaan.Web\\Perusahaan.Web.csproj|solutionrelative:perusahaan.web\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8FD95E6-A56B-40D2-B7B3-6A62A512B1D7}|Perusahaan.API\\Perusahaan.API.csproj|c:\\users\\irfan\\source\\repos\\perusahaansolution\\perusahaan.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F8FD95E6-A56B-40D2-B7B3-6A62A512B1D7}|Perusahaan.API\\Perusahaan.API.csproj|solutionrelative:perusahaan.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8FD95E6-A56B-40D2-B7B3-6A62A512B1D7}|Perusahaan.API\\Perusahaan.API.csproj|c:\\users\\irfan\\source\\repos\\perusahaansolution\\perusahaan.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8FD95E6-A56B-40D2-B7B3-6A62A512B1D7}|Perusahaan.API\\Perusahaan.API.csproj|solutionrelative:perusahaan.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC087A39-279F-422C-A00F-229D2C84E446}|Perusahaan.Web\\Perusahaan.Web.csproj|c:\\users\\irfan\\source\\repos\\perusahaansolution\\perusahaan.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC087A39-279F-422C-A00F-229D2C84E446}|Perusahaan.Web\\Perusahaan.Web.csproj|solutionrelative:perusahaan.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC087A39-279F-422C-A00F-229D2C84E446}|Perusahaan.Web\\Perusahaan.Web.csproj|c:\\users\\irfan\\source\\repos\\perusahaansolution\\perusahaan.web\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DC087A39-279F-422C-A00F-229D2C84E446}|Perusahaan.Web\\Perusahaan.Web.csproj|solutionrelative:perusahaan.web\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8FD95E6-A56B-40D2-B7B3-6A62A512B1D7}|Perusahaan.API\\Perusahaan.API.csproj|c:\\users\\irfan\\source\\repos\\perusahaansolution\\perusahaan.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F8FD95E6-A56B-40D2-B7B3-6A62A512B1D7}|Perusahaan.API\\Perusahaan.API.csproj|solutionrelative:perusahaan.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8FD95E6-A56B-40D2-B7B3-6A62A512B1D7}|Perusahaan.API\\Perusahaan.API.csproj|c:\\users\\irfan\\source\\repos\\perusahaansolution\\perusahaan.api\\perusahaan.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{F8FD95E6-A56B-40D2-B7B3-6A62A512B1D7}|Perusahaan.API\\Perusahaan.API.csproj|solutionrelative:perusahaan.api\\perusahaan.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8FD95E6-A56B-40D2-B7B3-6A62A512B1D7}|Perusahaan.API\\Perusahaan.API.csproj|c:\\users\\irfan\\source\\repos\\perusahaansolution\\perusahaan.api\\controllers\\pegawaicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8FD95E6-A56B-40D2-B7B3-6A62A512B1D7}|Perusahaan.API\\Perusahaan.API.csproj|solutionrelative:perusahaan.api\\controllers\\pegawaicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8FD95E6-A56B-40D2-B7B3-6A62A512B1D7}|Perusahaan.API\\Perusahaan.API.csproj|c:\\users\\irfan\\source\\repos\\perusahaansolution\\perusahaan.api\\perusahaan.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F8FD95E6-A56B-40D2-B7B3-6A62A512B1D7}|Perusahaan.API\\Perusahaan.API.csproj|solutionrelative:perusahaan.api\\perusahaan.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8FD95E6-A56B-40D2-B7B3-6A62A512B1D7}|Perusahaan.API\\Perusahaan.API.csproj|c:\\users\\irfan\\source\\repos\\perusahaansolution\\perusahaan.api\\models\\pegawai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8FD95E6-A56B-40D2-B7B3-6A62A512B1D7}|Perusahaan.API\\Perusahaan.API.csproj|solutionrelative:perusahaan.api\\models\\pegawai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC087A39-279F-422C-A00F-229D2C84E446}|Perusahaan.Web\\Perusahaan.Web.csproj|c:\\users\\irfan\\source\\repos\\perusahaansolution\\perusahaan.web\\models\\pegawaidetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC087A39-279F-422C-A00F-229D2C84E446}|Perusahaan.Web\\Perusahaan.Web.csproj|solutionrelative:perusahaan.web\\models\\pegawaidetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC087A39-279F-422C-A00F-229D2C84E446}|Perusahaan.Web\\Perusahaan.Web.csproj|c:\\users\\irfan\\source\\repos\\perusahaansolution\\perusahaan.web\\perusahaan.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DC087A39-279F-422C-A00F-229D2C84E446}|Perusahaan.Web\\Perusahaan.Web.csproj|solutionrelative:perusahaan.web\\perusahaan.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Irfan\\.nuget\\packages\\epplus\\8.1.0\\readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8FD95E6-A56B-40D2-B7B3-6A62A512B1D7}|Perusahaan.API\\Perusahaan.API.csproj|c:\\users\\irfan\\source\\repos\\perusahaansolution\\perusahaan.api\\models\\pegawaidetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8FD95E6-A56B-40D2-B7B3-6A62A512B1D7}|Perusahaan.API\\Perusahaan.API.csproj|solutionrelative:perusahaan.api\\models\\pegawaidetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC087A39-279F-422C-A00F-229D2C84E446}|Perusahaan.Web\\Perusahaan.Web.csproj|c:\\users\\irfan\\source\\repos\\perusahaansolution\\perusahaan.web\\pages\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC087A39-279F-422C-A00F-229D2C84E446}|Perusahaan.Web\\Perusahaan.Web.csproj|solutionrelative:perusahaan.web\\pages\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC087A39-279F-422C-A00F-229D2C84E446}|Perusahaan.Web\\Perusahaan.Web.csproj|c:\\users\\irfan\\source\\repos\\perusahaansolution\\perusahaan.web\\pages\\upload.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC087A39-279F-422C-A00F-229D2C84E446}|Perusahaan.Web\\Perusahaan.Web.csproj|solutionrelative:perusahaan.web\\pages\\upload.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC087A39-279F-422C-A00F-229D2C84E446}|Perusahaan.Web\\Perusahaan.Web.csproj|c:\\users\\irfan\\source\\repos\\perusahaansolution\\perusahaan.web\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC087A39-279F-422C-A00F-229D2C84E446}|Perusahaan.Web\\Perusahaan.Web.csproj|solutionrelative:perusahaan.web\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC087A39-279F-422C-A00F-229D2C84E446}|Perusahaan.Web\\Perusahaan.Web.csproj|c:\\users\\irfan\\source\\repos\\perusahaansolution\\perusahaan.web\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC087A39-279F-422C-A00F-229D2C84E446}|Perusahaan.Web\\Perusahaan.Web.csproj|solutionrelative:perusahaan.web\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8FD95E6-A56B-40D2-B7B3-6A62A512B1D7}|Perusahaan.API\\Perusahaan.API.csproj|c:\\users\\irfan\\source\\repos\\perusahaansolution\\perusahaan.api\\services\\pegawaiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8FD95E6-A56B-40D2-B7B3-6A62A512B1D7}|Perusahaan.API\\Perusahaan.API.csproj|solutionrelative:perusahaan.api\\services\\pegawaiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8FD95E6-A56B-40D2-B7B3-6A62A512B1D7}|Perusahaan.API\\Perusahaan.API.csproj|c:\\users\\irfan\\source\\repos\\perusahaansolution\\perusahaan.api\\interfaces\\ipegawaiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8FD95E6-A56B-40D2-B7B3-6A62A512B1D7}|Perusahaan.API\\Perusahaan.API.csproj|solutionrelative:perusahaan.api\\interfaces\\ipegawaiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PegawaiController.cs",
+              "DocumentMoniker": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.API\\Controllers\\PegawaiController.cs",
+              "RelativeDocumentMoniker": "Perusahaan.API\\Controllers\\PegawaiController.cs",
+              "ToolTip": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.API\\Controllers\\PegawaiController.cs",
+              "RelativeToolTip": "Perusahaan.API\\Controllers\\PegawaiController.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAowHsAAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T04:26:57.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.API\\appsettings.json",
+              "RelativeDocumentMoniker": "Perusahaan.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.API\\appsettings.json",
+              "RelativeToolTip": "Perusahaan.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-30T04:12:25.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.Web\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Perusahaan.Web\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.Web\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Perusahaan.Web\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-30T10:06:38.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Perusahaan.API.http",
+              "DocumentMoniker": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.API\\Perusahaan.API.http",
+              "RelativeDocumentMoniker": "Perusahaan.API\\Perusahaan.API.http",
+              "ToolTip": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.API\\Perusahaan.API.http",
+              "RelativeToolTip": "Perusahaan.API\\Perusahaan.API.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-08-30T08:14:57.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.Web\\Program.cs",
+              "RelativeDocumentMoniker": "Perusahaan.Web\\Program.cs",
+              "ToolTip": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.Web\\Program.cs",
+              "RelativeToolTip": "Perusahaan.Web\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAWwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T06:01:58.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.Web\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Perusahaan.Web\\Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.Web\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "Perusahaan.Web\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwBUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T06:01:24.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Upload.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.Web\\Pages\\Upload.cshtml.cs",
+              "RelativeDocumentMoniker": "Perusahaan.Web\\Pages\\Upload.cshtml.cs",
+              "ToolTip": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.Web\\Pages\\Upload.cshtml.cs",
+              "RelativeToolTip": "Perusahaan.Web\\Pages\\Upload.cshtml.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAA7wCMAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T06:14:28.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Perusahaan.API.csproj",
+              "DocumentMoniker": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.API\\Perusahaan.API.csproj",
+              "RelativeDocumentMoniker": "Perusahaan.API\\Perusahaan.API.csproj",
+              "ToolTip": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.API\\Perusahaan.API.csproj",
+              "RelativeToolTip": "Perusahaan.API\\Perusahaan.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-30T05:35:40.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.API\\Program.cs",
+              "RelativeDocumentMoniker": "Perusahaan.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.API\\Program.cs",
+              "RelativeToolTip": "Perusahaan.API\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAWwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T04:25:49.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Perusahaan.API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Perusahaan.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-30T10:06:12.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PegawaiDetail.cs",
+              "DocumentMoniker": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.Web\\Models\\PegawaiDetail.cs",
+              "RelativeDocumentMoniker": "Perusahaan.Web\\Models\\PegawaiDetail.cs",
+              "ToolTip": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.Web\\Models\\PegawaiDetail.cs",
+              "RelativeToolTip": "Perusahaan.Web\\Models\\PegawaiDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T05:58:40.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "readme.txt",
+              "DocumentMoniker": "C:\\Users\\Irfan\\.nuget\\packages\\epplus\\8.1.0\\readme.txt",
+              "RelativeDocumentMoniker": "..\\..\\..\\.nuget\\packages\\epplus\\8.1.0\\readme.txt",
+              "ToolTip": "C:\\Users\\Irfan\\.nuget\\packages\\epplus\\8.1.0\\readme.txt",
+              "RelativeToolTip": "..\\..\\..\\.nuget\\packages\\epplus\\8.1.0\\readme.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-08-30T06:11:51.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Perusahaan.Web.csproj",
+              "DocumentMoniker": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.Web\\Perusahaan.Web.csproj",
+              "RelativeDocumentMoniker": "Perusahaan.Web\\Perusahaan.Web.csproj",
+              "ToolTip": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.Web\\Perusahaan.Web.csproj",
+              "RelativeToolTip": "Perusahaan.Web\\Perusahaan.Web.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-30T05:58:18.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Pegawai.cs",
+              "DocumentMoniker": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.API\\Models\\Pegawai.cs",
+              "RelativeDocumentMoniker": "Perusahaan.API\\Models\\Pegawai.cs",
+              "ToolTip": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.API\\Models\\Pegawai.cs",
+              "RelativeToolTip": "Perusahaan.API\\Models\\Pegawai.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T04:24:28.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PegawaiDetail.cs",
+              "DocumentMoniker": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.API\\Models\\PegawaiDetail.cs",
+              "RelativeDocumentMoniker": "Perusahaan.API\\Models\\PegawaiDetail.cs",
+              "ToolTip": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.API\\Models\\PegawaiDetail.cs",
+              "RelativeToolTip": "Perusahaan.API\\Models\\PegawaiDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T04:11:51.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.Web\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "Perusahaan.Web\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.Web\\Pages\\Index.cshtml",
+              "RelativeToolTip": "Perusahaan.Web\\Pages\\Index.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAWwBkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T05:59:03.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.Web\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Perusahaan.Web\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.Web\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Perusahaan.Web\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T07:42:01.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Upload.cshtml",
+              "DocumentMoniker": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.Web\\Pages\\Upload.cshtml",
+              "RelativeDocumentMoniker": "Perusahaan.Web\\Pages\\Upload.cshtml",
+              "ToolTip": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.Web\\Pages\\Upload.cshtml",
+              "RelativeToolTip": "Perusahaan.Web\\Pages\\Upload.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T06:08:48.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.Web\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Perusahaan.Web\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.Web\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Perusahaan.Web\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T06:09:08.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PegawaiService.cs",
+              "DocumentMoniker": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.API\\Services\\PegawaiService.cs",
+              "RelativeDocumentMoniker": "Perusahaan.API\\Services\\PegawaiService.cs",
+              "ToolTip": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.API\\Services\\PegawaiService.cs",
+              "RelativeToolTip": "Perusahaan.API\\Services\\PegawaiService.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAuwFAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T04:25:25.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IPegawaiService.cs",
+              "DocumentMoniker": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.API\\Interfaces\\IPegawaiService.cs",
+              "RelativeDocumentMoniker": "Perusahaan.API\\Interfaces\\IPegawaiService.cs",
+              "ToolTip": "C:\\Users\\Irfan\\source\\repos\\PerusahaanSolution\\Perusahaan.API\\Interfaces\\IPegawaiService.cs",
+              "RelativeToolTip": "Perusahaan.API\\Interfaces\\IPegawaiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T04:18:28.021Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

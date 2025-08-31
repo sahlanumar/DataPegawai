@@ -1,0 +1,47 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Daftar Pegawai";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Daftar Data Pegawai</h1>
+    <p>Data diambil dari Backend API.</p>
+</div>
+
+<hr />
+
+<table class="table table-bordered table-striped">
+    <thead class="thead-dark">
+        <tr>
+            <th>Kode Pegawai</th>
+            <th>Nama Pegawai</th>
+            <th>Cabang</th>
+            <th>Jabatan</th>
+            <th>Kontrak Mulai</th>
+            <th>Kontrak Habis</th>
+        </tr>
+    </thead>
+    <tbody>
+        @if (Model.PegawaiList.Any())
+        {
+            @foreach (var pegawai in Model.PegawaiList)
+            {
+                <tr>
+                    <td>@pegawai.KodePegawai</td>
+                    <td>@pegawai.NamaPegawai</td>
+                    <td>@pegawai.NamaCabang</td>
+                    <td>@pegawai.NamaJabatan</td>
+                    <td>@pegawai.TanggalMulaiKontrak.ToString("dd MMMM yyyy")</td>
+                    <td>@pegawai.TanggalHabisKontrak.ToString("dd MMMM yyyy")</td>
+                </tr>
+            }
+        }
+        else
+        {
+            <tr class="text-center">
+                <td colspan="6">Gagal memuat data dari API. Pastikan proyek Perusahaan.API sedang berjalan.</td>
+            </tr>
+        }
+    </tbody>
+</table>
